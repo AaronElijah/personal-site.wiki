@@ -19,7 +19,11 @@ For example, it is typical in rotations using Euler angles that you start rotati
 
 This is typically not an issue as you can just rotate all axes again to get out of it. However, this leads to inefficient rotations. This is one of the reasons why Euler angles are not used in ThreeJS to describe the rotation of a mesh/object in a scene.
 
+![Euler angles](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Eulerangles.svg/1024px-Eulerangles.svg.png)
+
+
 ## How do quaternions help?
 
+Think of quaternions
 
 
