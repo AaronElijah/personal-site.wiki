@@ -22,7 +22,7 @@ This is typically not an issue as you can just rotate all axes again to get out 
 ![Euler angles](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Eulerangles.svg/1024px-Eulerangles.svg.png)
 
 
-## How do quaternions help?
+## How do quaternions help
 
 Think of quaternions
 
