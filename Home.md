@@ -23,13 +23,12 @@ This is typically not an issue as you can just rotate all axes again to get out 
 
 ## How do quaternions help rotation?
 
-h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
+v = a + b<bold>i</bold> + c<bold>j</bold> + d<bold>k</bold>
 
 Two reasons:
  
-
 1. Avoid Gimbal Lock
 
-Quaternions represent essentially the orientation of a 
+Quaternions have real number coefficients of a, b, c, d. Each of these coefficients, other than a, is applied to 3-dimensional imaginary axes called i, j, k. Rather than a coordinate system that describes the rotation of one set of axes from a fixed axis frame (Euler angles), quaternions describe the orientation around the 3-dimensional axes. This works out meaning that the path between two orientations can be easily calculated without the risk of Gimbal lock causing the rotation to have a longer path than is needed.
 
 
