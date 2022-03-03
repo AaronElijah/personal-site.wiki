@@ -21,9 +21,15 @@ This is typically not an issue as you can just rotate all axes again to get out 
 
 ![Euler angles](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Eulerangles.svg/1024px-Eulerangles.svg.png)
 
+## How do quaternions help rotation?
 
-## How do quaternions help
+h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
 
-Think of quaternions
+Two reasons:
+ 
+
+1. Avoid Gimbal Lock
+
+Quaternions represent essentially the orientation of a 
 
 
